@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>點擊外部關閉的 Modal</title>
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    button {
+      font: inherit;
+      padding: .6em 1.2em;
+      border: 0;
+      border-radius: 8px;
+      background: #2563eb;
+      color: #fff;
+      cursor: pointer;
+    }
+    button.secondary { background: #e5e7eb; color: #111; }
+
+    dialog {
+      border: 0;
+      border-radius: 12px;
+      padding: 1.5rem;
+      width: min(90vw, 28rem);
+      box-shadow: 0 10px 40px rgb(0 0 0 / .3);
+    }
+
+    dialog:modal {
+      overscroll-behavior: contain; /* 避免捲動穿透到背後頁面 */
+    }
+
+    dialog::backdrop {
+      background: rgb(0 0 0 / .5);
+      backdrop-filter: blur(2px);
+      overflow: hidden;
+      overscroll-behavior: contain;
+    }
+
+    dialog h1 { margin-top: 0; font-size: 1.25rem; }
+    .actions { display: flex; justify-content: flex-end; gap: .5rem; }
+  </style>
+</head>
+<body>
+
+  <button type="button" id="openBtn">開啟 Modal</button>
+
+  <!-- closedby="any"：點擊外部、按 Esc 都可關閉 -->
+  <dialog id="myDialog" closedby="any" aria-labelledby="dialogTitle">
+    <h1 id="dialogTitle">這是 Modal</h1>
+    <p>點擊對話框外面的暗色區域、按 Esc，或按下方按鈕都可以關閉。</p>
+    <form method="dialog" class="actions">
+      <button class="secondary" value="close">關閉</button>
+    </form>
+  </dialog>
+
+  <script>
+    const dialog = document.getElementById('myDialog');
+    document.getElementById('openBtn').addEventListener('click', () => dialog.showModal());
+
+    // 不支援 closedby 的瀏覽器（如 Safari）：自行判斷點擊位置
+    if (!('closedBy' in HTMLDialogElement.prototype)) {
+      const outside = (e) => {
+        const r = dialog.getBoundingClientRect();
+        return e.clientX < r.left || e.clientX > r.right ||
+               e.clientY < r.top  || e.clientY > r.bottom;
+      };
+      let pressedOutside = false;
+      dialog.addEventListener('pointerdown', (e) => { pressedOutside = outside(e); });
+      // 按下與放開都在外面才關閉，避免選取文字時拖到外面誤關
+      dialog.addEventListener('pointerup', (e) => {
+        if (pressedOutside && outside(e)) dialog.close();
+      });
+    }
+  </script>
+</body>
+</html>
