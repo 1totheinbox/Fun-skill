@@ -13,6 +13,10 @@
 
 每個 skill 資料夾內的 `SOURCE.md` 記錄了來源網址、原始路徑與複製時的 commit。
 
+## 網頁設計與視覺化技能包
+
+另收錄 10 組上游、44 個設計 Skills，以固定版本安裝到這個專案。見 [網頁設計與視覺化 Skills](DESIGN-SKILLS.md) 的清單和相依條件。此批檔案在執行 `python scripts/install-design-skills.py` 後才會出現在 `.claude/skills/`，並不隨一般 clone 自動下載。
+
 ## 目錄結構
 
 ```

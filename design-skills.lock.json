@@ -1,0 +1,292 @@
+[
+  {
+    "repo": "Nutlope/hallmark",
+    "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+    "date": "2026-11-11",
+    "paths": [
+      [
+        "skills/hallmark",
+        "hallmark"
+      ]
+    ],
+    "notices": [
+      "LICENSE"
+    ],
+    "note": "網站藝術方向、主題與畫面檢核；瀏覽器檢核需 Node／瀏覽器。"
+  },
+  {
+    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "commit": "5b829a25718a9156c809403bc09d259ca87e89b7",
+    "date": "2026-12-02",
+    "paths": [
+      [
+        ".claude/skills/banner-design",
+        "banner-design"
+      ],
+      [
+        ".claude/skills/brand",
+        "brand"
+      ],
+      [
+        ".claude/skills/design-system",
+        "design-system"
+      ],
+      [
+        ".claude/skills/design",
+        "design"
+      ],
+      [
+        ".claude/skills/slides",
+        "slides"
+      ],
+      [
+        ".claude/skills/ui-styling",
+        "ui-styling"
+      ],
+      [
+        ".claude/skills/ui-ux-pro-max",
+        "ui-ux-pro-max"
+      ]
+    ],
+    "notices": [
+      "LICENSE"
+    ],
+    "note": "設計系統、配色、字體與 UX 資料庫；主技能的檢索需 Python 3。"
+  },
+  {
+    "repo": "Leonxlnx/taste-skill",
+    "commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+    "date": "2026-11-27",
+    "paths": [
+      [
+        "skills/taste-skill",
+        "design-taste-frontend"
+      ]
+    ],
+    "notices": [
+      "LICENSE"
+    ],
+    "note": "品牌網站藝術方向、版面與素材；部分檢核需 Node 22+ 與 Chromium。"
+  },
+  {
+    "repo": "oso95/scroll-world",
+    "commit": "71cc36d3bb150248ae36a2c552f9cbf88802a79c",
+    "date": "2026-07-28",
+    "paths": [
+      [
+        "skills/scroll-world",
+        "scroll-world"
+      ]
+    ],
+    "notices": [
+      "LICENSE"
+    ],
+    "note": "捲動驅動影片與 3D 感落地頁；已有素材可直接使用，部分影片生成選項用外部服務。"
+  },
+  {
+    "repo": "jakubkrehel/skills",
+    "commit": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+    "date": "2026-11-18",
+    "paths": [
+      [
+        "skills/better-accessibility",
+        "better-accessibility"
+      ],
+      [
+        "skills/better-colors",
+        "better-colors"
+      ],
+      [
+        "skills/better-interface",
+        "better-interface"
+      ],
+      [
+        "skills/better-layout",
+        "better-layout"
+      ],
+      [
+        "skills/better-motion",
+        "better-motion"
+      ],
+      [
+        "skills/better-typography",
+        "better-typography"
+      ],
+      [
+        "skills/better-ui",
+        "better-ui"
+      ],
+      [
+        "skills/better-writing",
+        "better-writing"
+      ],
+      [
+        "skills/break",
+        "break"
+      ],
+      [
+        "skills/build-design",
+        "build-design"
+      ],
+      [
+        "skills/explain-interface",
+        "explain-interface"
+      ],
+      [
+        "skills/interface-review",
+        "interface-review"
+      ],
+      [
+        "skills/state-machine",
+        "state-machine"
+      ],
+      [
+        "skills/variant",
+        "variant"
+      ]
+    ],
+    "notices": [
+      "LICENSE"
+    ],
+    "note": "介面評審、可及性、字體、排版、文案與動效；不收通用自主流程 afk、upskill。"
+  },
+  {
+    "repo": "zarazhangrui/frontend-slides",
+    "commit": "9906a34d640d2111f724544cbc50f7f130569ae1",
+    "date": "2026-06-23",
+    "paths": [
+      [
+        "plugins/frontend-slides/skills/frontend-slides",
+        "frontend-slides"
+      ]
+    ],
+    "notices": [
+      "LICENSE"
+    ],
+    "note": "HTML 簡報、模板與轉場；匯入 PPTX 時另需 Python 依賴。"
+  },
+  {
+    "repo": "cathrynlavery/diagram-design",
+    "commit": "8a6398c954b61fd98e0a7cfbd4f384ec10e1b7d6",
+    "date": "2026-12-01",
+    "paths": [
+      [
+        "skills/diagram-design",
+        "diagram-design"
+      ]
+    ],
+    "notices": [
+      "LICENSE",
+      "THIRD_PARTY_LICENSES.md"
+    ],
+    "note": "編輯風格的 HTML／SVG 圖表、模板與版面檢核。"
+  },
+  {
+    "repo": "tt-a1i/archify",
+    "commit": "3dccf81688933b5a019b2487c806ccf2c54e840b",
+    "date": "2026-12-01",
+    "paths": [
+      [
+        "archify",
+        "archify"
+      ]
+    ],
+    "notices": [
+      "LICENSE",
+      "LICENSE-MIT",
+      "NOTICE",
+      "THIRD_PARTY_NOTICES.md"
+    ],
+    "note": "互動架構圖、流程圖與程式庫說明；本次收主技能，不含選配 archify-pr。"
+  },
+  {
+    "repo": "JCodesMore/ai-website-cloner-template",
+    "commit": "14085f8ba2a15b5e7f509c78dfc4017dbbfced6d",
+    "date": "2026-11-25",
+    "paths": [
+      [
+        ".agents/skills/clone-website",
+        "clone-website"
+      ]
+    ],
+    "notices": [
+      "LICENSE"
+    ],
+    "note": "重建有權重製的網頁；僅收 Skill，不含 Next.js 範本。"
+  },
+  {
+    "repo": "google-labs-code/stitch-skills",
+    "commit": "347cd50212b2a293fadb84f106f5f5b79fabf4d8",
+    "date": "2026-12-01",
+    "paths": [
+      [
+        "plugins/stitch-build/skills/react-components",
+        "stitch-react-components"
+      ],
+      [
+        "plugins/stitch-build/skills/react-native",
+        "stitch-react-native"
+      ],
+      [
+        "plugins/stitch-build/skills/react-vite-dashboard",
+        "stitch-react-vite-dashboard"
+      ],
+      [
+        "plugins/stitch-build/skills/remotion",
+        "stitch-remotion"
+      ],
+      [
+        "plugins/stitch-build/skills/shadcn-ui",
+        "stitch-shadcn-ui"
+      ],
+      [
+        "plugins/stitch-design/skills/code-to-design",
+        "stitch-code-to-design"
+      ],
+      [
+        "plugins/stitch-design/skills/extract-design-md",
+        "stitch-extract-design-md"
+      ],
+      [
+        "plugins/stitch-design/skills/extract-static-html",
+        "stitch-extract-static-html"
+      ],
+      [
+        "plugins/stitch-design/skills/generate-design",
+        "stitch-generate-design"
+      ],
+      [
+        "plugins/stitch-design/skills/manage-design-system",
+        "stitch-manage-design-system"
+      ],
+      [
+        "plugins/stitch-design/skills/upload-to-stitch",
+        "stitch-upload-to-stitch"
+      ],
+      [
+        "plugins/stitch-utilities/skills/design-md",
+        "stitch-design-md"
+      ],
+      [
+        "plugins/stitch-utilities/skills/enhance-prompt",
+        "stitch-enhance-prompt"
+      ],
+      [
+        "plugins/stitch-utilities/skills/site-md",
+        "stitch-site-md"
+      ],
+      [
+        "plugins/stitch-utilities/skills/stitch-loop",
+        "stitch-loop"
+      ],
+      [
+        "plugins/stitch-utilities/skills/taste-design",
+        "stitch-taste-design"
+      ]
+    ],
+    "notices": [
+      "LICENSE"
+    ],
+    "note": "Google Stitch 設計、轉換與工具三套技能；需另設定 Stitch MCP，金鑰勿入庫。"
+  }
+]
