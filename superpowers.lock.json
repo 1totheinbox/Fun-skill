@@ -1,0 +1,72 @@
+[
+  {
+    "repo": "obra/superpowers",
+    "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+    "date": "2026-11-03",
+    "notices": [
+      "LICENSE"
+    ],
+    "paths": [
+      [
+        "skills/brainstorming",
+        "brainstorming"
+      ],
+      [
+        "skills/writing-plans",
+        "writing-plans"
+      ],
+      [
+        "skills/executing-plans",
+        "executing-plans"
+      ],
+      [
+        "skills/test-driven-development",
+        "test-driven-development"
+      ],
+      [
+        "skills/systematic-debugging",
+        "systematic-debugging"
+      ],
+      [
+        "skills/verification-before-completion",
+        "verification-before-completion"
+      ],
+      [
+        "skills/diagnosing-superpowers",
+        "diagnosing-superpowers"
+      ],
+      [
+        "skills/dispatching-parallel-agents",
+        "dispatching-parallel-agents"
+      ],
+      [
+        "skills/subagent-driven-development",
+        "subagent-driven-development"
+      ],
+      [
+        "skills/requesting-code-review",
+        "requesting-code-review"
+      ],
+      [
+        "skills/receiving-code-review",
+        "receiving-code-review"
+      ],
+      [
+        "skills/using-git-worktrees",
+        "using-git-worktrees"
+      ],
+      [
+        "skills/finishing-a-development-branch",
+        "finishing-a-development-branch"
+      ],
+      [
+        "skills/writing-skills",
+        "writing-skills"
+      ],
+      [
+        "skills/using-superpowers",
+        "using-superpowers"
+      ]
+    ]
+  }
+]
