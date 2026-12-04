@@ -17,6 +17,10 @@
 
 另收錄 10 組上游、44 個設計 Skills，以固定版本安裝到這個專案。見 [網頁設計與視覺化 Skills](DESIGN-SKILLS.md) 的清單和相依條件。此批檔案在執行 `python scripts/install-design-skills.py` 後才會出現在 `.claude/skills/`，並不隨一般 clone 自動下載。
 
+## 開發流程與品質管理技能包
+
+收錄 [Superpowers v7.0.2](SUPERPOWERS.md) 的 15 個固定版本 Skills。執行 `python scripts/install-superpowers.py` 安裝至 `.claude/skills/`；完整插件與專案技能模式的差異見說明文件。
+
 ## 目錄結構
 
 ```
